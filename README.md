@@ -16,8 +16,7 @@
 ---
 
 ## 🙋‍♀️ About Me
-
-Ingénieure en devenir, passionnée par la construction d'applications web robustes et bien architecturées. J'aime travailler sur des projets full-stack qui résolvent de vrais problèmes — et j'ai déjà plusieurs réalisations concrètes derrière moi.
+Engineering student with a strong passion for building scalable, well-structured web applications. I thrive on full-stack challenges that make a real impact — driven by a desire to solve real-world problems.
 
 ## 📬 Contact
 
