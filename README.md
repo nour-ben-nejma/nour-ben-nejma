@@ -16,7 +16,7 @@
 ---
 
 ## 🙋‍♀️ About Me
-Engineering student with a strong passion for building scalable, well-structured web applications. I thrive on full-stack challenges that make a real impact — driven by a desire to solve real-world problems.
+Engineering student with a strong passion for building scalable, well-structured web applications. I thrive on full-stack challenges that make a real impact — driven by a desire to solve real-world problems — and I’m increasingly focused on integrating AI capabilities into modern web systems to unlock smarter, more adaptive user experiences.
 
 ## 📬 Contact
 
