@@ -1,13 +1,5 @@
 #  Hi, I'm Nour El Houda Ben Nejma
 
-<div align="center">
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=435&lines=Software+Engineering+Student;Full-Stack+Developer;Always+learning%2C+always+building+%F0%9F%9A%80)
-
-</div>
-
----
-
 ## 🎓 Education
 
 -  **Software Engineering Cycle** — ISIMM *(current)*
