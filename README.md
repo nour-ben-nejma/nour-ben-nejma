@@ -1,16 +1,16 @@
 #  Hi, I'm Nour El Houda Ben Nejma
 
-## 🎓 Education
+##  Education
 
 -  **Software Engineering Cycle** — ISIMM *(current)*
 -  **Bachelor's in Computer Science** — ISIMM *(Graduated 2025)*
 
 ---
 
-## 🙋‍♀️ About Me
+##  About Me
 Engineering student with a strong passion for building scalable, well-structured web applications. I thrive on full-stack challenges that make a real impact — driven by a desire to solve real-world problems — and I’m increasingly focused on integrating AI capabilities into modern web systems to unlock smarter, more adaptive user experiences.
 
-## 📬 Contact
+##  Contact
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bennejmanour05@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bennejmanourelhouda/?locale=en-US/)
